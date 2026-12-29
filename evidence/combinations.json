@@ -1,0 +1,5808 @@
+{
+  "metadata": {
+    "utc": "2026-12-29T03:15:58.534Z",
+    "browser": "158.0.8127.0",
+    "clock": "08:14",
+    "sha256": "ab495e3c888314b59e7122d1fde31ec278ee30773b09a60c8baecb8338c99400",
+    "inputSHA256": "4b83493bac3b4884a797fb9e5c07b87a6062bd664cd62c273c5d474677f0303e"
+  },
+  "matrix": [
+    {
+      "width": 320,
+      "height": 568,
+      "results": [
+        {
+          "base": "ice",
+          "wallpaper": "ice",
+          "model": "ice",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            246.99999999999997,
+            84
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "ice",
+          "wallpaper": "ice",
+          "model": "night",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            246.99999999999997,
+            84
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "ice",
+          "wallpaper": "ice",
+          "model": "cream",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            246.99999999999997,
+            84
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "ice",
+          "wallpaper": "ice",
+          "model": "dusk",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            246.99999999999997,
+            84
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "ice",
+          "wallpaper": "night",
+          "model": "ice",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            246.99999999999997,
+            84
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "ice",
+          "wallpaper": "night",
+          "model": "night",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            246.99999999999997,
+            84
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "ice",
+          "wallpaper": "night",
+          "model": "cream",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            246.99999999999997,
+            84
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "ice",
+          "wallpaper": "night",
+          "model": "dusk",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            246.99999999999997,
+            84
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "ice",
+          "wallpaper": "cream",
+          "model": "ice",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            246.99999999999997,
+            84
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "ice",
+          "wallpaper": "cream",
+          "model": "night",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            246.99999999999997,
+            84
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "ice",
+          "wallpaper": "cream",
+          "model": "cream",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            246.99999999999997,
+            84
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "ice",
+          "wallpaper": "cream",
+          "model": "dusk",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            246.99999999999997,
+            84
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "ice",
+          "wallpaper": "dusk",
+          "model": "ice",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            246.99999999999997,
+            84
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "ice",
+          "wallpaper": "dusk",
+          "model": "night",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            246.99999999999997,
+            84
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "ice",
+          "wallpaper": "dusk",
+          "model": "cream",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            246.99999999999997,
+            84
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "ice",
+          "wallpaper": "dusk",
+          "model": "dusk",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            246.99999999999997,
+            84
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "night",
+          "wallpaper": "ice",
+          "model": "ice",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            246.99999999999997,
+            84
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "night",
+          "wallpaper": "ice",
+          "model": "night",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            246.99999999999997,
+            84
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "night",
+          "wallpaper": "ice",
+          "model": "cream",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            246.99999999999997,
+            84
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "night",
+          "wallpaper": "ice",
+          "model": "dusk",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            246.99999999999997,
+            84
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "night",
+          "wallpaper": "night",
+          "model": "ice",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            246.99999999999997,
+            84
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "night",
+          "wallpaper": "night",
+          "model": "night",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            246.99999999999997,
+            84
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "night",
+          "wallpaper": "night",
+          "model": "cream",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            246.99999999999997,
+            84
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "night",
+          "wallpaper": "night",
+          "model": "dusk",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            246.99999999999997,
+            84
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "night",
+          "wallpaper": "cream",
+          "model": "ice",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            246.99999999999997,
+            84
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "night",
+          "wallpaper": "cream",
+          "model": "night",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            246.99999999999997,
+            84
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "night",
+          "wallpaper": "cream",
+          "model": "cream",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            246.99999999999997,
+            84
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "night",
+          "wallpaper": "cream",
+          "model": "dusk",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            246.99999999999997,
+            84
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "night",
+          "wallpaper": "dusk",
+          "model": "ice",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            246.99999999999997,
+            84
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "night",
+          "wallpaper": "dusk",
+          "model": "night",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            246.99999999999997,
+            84
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "night",
+          "wallpaper": "dusk",
+          "model": "cream",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            246.99999999999997,
+            84
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "night",
+          "wallpaper": "dusk",
+          "model": "dusk",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            246.99999999999997,
+            84
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "cream",
+          "wallpaper": "ice",
+          "model": "ice",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            246.99999999999997,
+            84
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "cream",
+          "wallpaper": "ice",
+          "model": "night",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            246.99999999999997,
+            84
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "cream",
+          "wallpaper": "ice",
+          "model": "cream",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            246.99999999999997,
+            84
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "cream",
+          "wallpaper": "ice",
+          "model": "dusk",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            246.99999999999997,
+            84
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "cream",
+          "wallpaper": "night",
+          "model": "ice",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            246.99999999999997,
+            84
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "cream",
+          "wallpaper": "night",
+          "model": "night",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            246.99999999999997,
+            84
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "cream",
+          "wallpaper": "night",
+          "model": "cream",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            246.99999999999997,
+            84
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "cream",
+          "wallpaper": "night",
+          "model": "dusk",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            246.99999999999997,
+            84
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "cream",
+          "wallpaper": "cream",
+          "model": "ice",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            246.99999999999997,
+            84
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "cream",
+          "wallpaper": "cream",
+          "model": "night",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            246.99999999999997,
+            84
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "cream",
+          "wallpaper": "cream",
+          "model": "cream",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            246.99999999999997,
+            84
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "cream",
+          "wallpaper": "cream",
+          "model": "dusk",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            246.99999999999997,
+            84
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "cream",
+          "wallpaper": "dusk",
+          "model": "ice",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            246.99999999999997,
+            84
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "cream",
+          "wallpaper": "dusk",
+          "model": "night",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            246.99999999999997,
+            84
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "cream",
+          "wallpaper": "dusk",
+          "model": "cream",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            246.99999999999997,
+            84
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "cream",
+          "wallpaper": "dusk",
+          "model": "dusk",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            246.99999999999997,
+            84
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "dusk",
+          "wallpaper": "ice",
+          "model": "ice",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            246.99999999999997,
+            84
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "dusk",
+          "wallpaper": "ice",
+          "model": "night",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            246.99999999999997,
+            84
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "dusk",
+          "wallpaper": "ice",
+          "model": "cream",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            246.99999999999997,
+            84
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "dusk",
+          "wallpaper": "ice",
+          "model": "dusk",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            246.99999999999997,
+            84
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "dusk",
+          "wallpaper": "night",
+          "model": "ice",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            246.99999999999997,
+            84
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "dusk",
+          "wallpaper": "night",
+          "model": "night",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            246.99999999999997,
+            84
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "dusk",
+          "wallpaper": "night",
+          "model": "cream",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            246.99999999999997,
+            84
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "dusk",
+          "wallpaper": "night",
+          "model": "dusk",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            246.99999999999997,
+            84
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "dusk",
+          "wallpaper": "cream",
+          "model": "ice",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            246.99999999999997,
+            84
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "dusk",
+          "wallpaper": "cream",
+          "model": "night",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            246.99999999999997,
+            84
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "dusk",
+          "wallpaper": "cream",
+          "model": "cream",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            246.99999999999997,
+            84
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "dusk",
+          "wallpaper": "cream",
+          "model": "dusk",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            246.99999999999997,
+            84
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "dusk",
+          "wallpaper": "dusk",
+          "model": "ice",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            246.99999999999997,
+            84
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "dusk",
+          "wallpaper": "dusk",
+          "model": "night",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            246.99999999999997,
+            84
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "dusk",
+          "wallpaper": "dusk",
+          "model": "cream",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            246.99999999999997,
+            84
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "dusk",
+          "wallpaper": "dusk",
+          "model": "dusk",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            246.99999999999997,
+            84
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        }
+      ],
+      "fail": []
+    },
+    {
+      "width": 480,
+      "height": 320,
+      "results": [
+        {
+          "base": "ice",
+          "wallpaper": "ice",
+          "model": "ice",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000006,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "ice",
+          "wallpaper": "ice",
+          "model": "night",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000006,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "ice",
+          "wallpaper": "ice",
+          "model": "cream",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000006,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "ice",
+          "wallpaper": "ice",
+          "model": "dusk",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000006,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "ice",
+          "wallpaper": "night",
+          "model": "ice",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000006,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "ice",
+          "wallpaper": "night",
+          "model": "night",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000006,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "ice",
+          "wallpaper": "night",
+          "model": "cream",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000006,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "ice",
+          "wallpaper": "night",
+          "model": "dusk",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000006,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "ice",
+          "wallpaper": "cream",
+          "model": "ice",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000006,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "ice",
+          "wallpaper": "cream",
+          "model": "night",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000006,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "ice",
+          "wallpaper": "cream",
+          "model": "cream",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000006,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "ice",
+          "wallpaper": "cream",
+          "model": "dusk",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000006,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "ice",
+          "wallpaper": "dusk",
+          "model": "ice",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000006,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "ice",
+          "wallpaper": "dusk",
+          "model": "night",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000006,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "ice",
+          "wallpaper": "dusk",
+          "model": "cream",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000006,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "ice",
+          "wallpaper": "dusk",
+          "model": "dusk",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000006,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "night",
+          "wallpaper": "ice",
+          "model": "ice",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000006,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "night",
+          "wallpaper": "ice",
+          "model": "night",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000006,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "night",
+          "wallpaper": "ice",
+          "model": "cream",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000006,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "night",
+          "wallpaper": "ice",
+          "model": "dusk",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000006,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "night",
+          "wallpaper": "night",
+          "model": "ice",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000006,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "night",
+          "wallpaper": "night",
+          "model": "night",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000006,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "night",
+          "wallpaper": "night",
+          "model": "cream",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000006,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "night",
+          "wallpaper": "night",
+          "model": "dusk",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000006,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "night",
+          "wallpaper": "cream",
+          "model": "ice",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000006,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "night",
+          "wallpaper": "cream",
+          "model": "night",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000006,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "night",
+          "wallpaper": "cream",
+          "model": "cream",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000006,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "night",
+          "wallpaper": "cream",
+          "model": "dusk",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000006,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "night",
+          "wallpaper": "dusk",
+          "model": "ice",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000006,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "night",
+          "wallpaper": "dusk",
+          "model": "night",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000006,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "night",
+          "wallpaper": "dusk",
+          "model": "cream",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000006,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "night",
+          "wallpaper": "dusk",
+          "model": "dusk",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000006,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "cream",
+          "wallpaper": "ice",
+          "model": "ice",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000006,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "cream",
+          "wallpaper": "ice",
+          "model": "night",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000006,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "cream",
+          "wallpaper": "ice",
+          "model": "cream",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000006,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "cream",
+          "wallpaper": "ice",
+          "model": "dusk",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000006,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "cream",
+          "wallpaper": "night",
+          "model": "ice",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000006,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "cream",
+          "wallpaper": "night",
+          "model": "night",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000006,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "cream",
+          "wallpaper": "night",
+          "model": "cream",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000006,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "cream",
+          "wallpaper": "night",
+          "model": "dusk",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000006,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "cream",
+          "wallpaper": "cream",
+          "model": "ice",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000006,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "cream",
+          "wallpaper": "cream",
+          "model": "night",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000006,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "cream",
+          "wallpaper": "cream",
+          "model": "cream",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000006,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "cream",
+          "wallpaper": "cream",
+          "model": "dusk",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000006,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "cream",
+          "wallpaper": "dusk",
+          "model": "ice",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000006,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "cream",
+          "wallpaper": "dusk",
+          "model": "night",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000006,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "cream",
+          "wallpaper": "dusk",
+          "model": "cream",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000006,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "cream",
+          "wallpaper": "dusk",
+          "model": "dusk",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000006,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "dusk",
+          "wallpaper": "ice",
+          "model": "ice",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000006,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "dusk",
+          "wallpaper": "ice",
+          "model": "night",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000006,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "dusk",
+          "wallpaper": "ice",
+          "model": "cream",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000006,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "dusk",
+          "wallpaper": "ice",
+          "model": "dusk",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000006,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "dusk",
+          "wallpaper": "night",
+          "model": "ice",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000006,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "dusk",
+          "wallpaper": "night",
+          "model": "night",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000006,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "dusk",
+          "wallpaper": "night",
+          "model": "cream",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000006,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "dusk",
+          "wallpaper": "night",
+          "model": "dusk",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000006,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "dusk",
+          "wallpaper": "cream",
+          "model": "ice",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000006,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "dusk",
+          "wallpaper": "cream",
+          "model": "night",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000006,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "dusk",
+          "wallpaper": "cream",
+          "model": "cream",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000006,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "dusk",
+          "wallpaper": "cream",
+          "model": "dusk",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000006,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "dusk",
+          "wallpaper": "dusk",
+          "model": "ice",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000006,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "dusk",
+          "wallpaper": "dusk",
+          "model": "night",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000006,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "dusk",
+          "wallpaper": "dusk",
+          "model": "cream",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000006,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "dusk",
+          "wallpaper": "dusk",
+          "model": "dusk",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000006,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        }
+      ],
+      "fail": []
+    },
+    {
+      "width": 568,
+      "height": 320,
+      "results": [
+        {
+          "base": "ice",
+          "wallpaper": "ice",
+          "model": "ice",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "ice",
+          "wallpaper": "ice",
+          "model": "night",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "ice",
+          "wallpaper": "ice",
+          "model": "cream",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "ice",
+          "wallpaper": "ice",
+          "model": "dusk",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "ice",
+          "wallpaper": "night",
+          "model": "ice",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "ice",
+          "wallpaper": "night",
+          "model": "night",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "ice",
+          "wallpaper": "night",
+          "model": "cream",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "ice",
+          "wallpaper": "night",
+          "model": "dusk",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "ice",
+          "wallpaper": "cream",
+          "model": "ice",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "ice",
+          "wallpaper": "cream",
+          "model": "night",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "ice",
+          "wallpaper": "cream",
+          "model": "cream",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "ice",
+          "wallpaper": "cream",
+          "model": "dusk",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "ice",
+          "wallpaper": "dusk",
+          "model": "ice",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "ice",
+          "wallpaper": "dusk",
+          "model": "night",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "ice",
+          "wallpaper": "dusk",
+          "model": "cream",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "ice",
+          "wallpaper": "dusk",
+          "model": "dusk",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "night",
+          "wallpaper": "ice",
+          "model": "ice",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "night",
+          "wallpaper": "ice",
+          "model": "night",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "night",
+          "wallpaper": "ice",
+          "model": "cream",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "night",
+          "wallpaper": "ice",
+          "model": "dusk",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "night",
+          "wallpaper": "night",
+          "model": "ice",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "night",
+          "wallpaper": "night",
+          "model": "night",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "night",
+          "wallpaper": "night",
+          "model": "cream",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "night",
+          "wallpaper": "night",
+          "model": "dusk",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "night",
+          "wallpaper": "cream",
+          "model": "ice",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "night",
+          "wallpaper": "cream",
+          "model": "night",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "night",
+          "wallpaper": "cream",
+          "model": "cream",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "night",
+          "wallpaper": "cream",
+          "model": "dusk",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "night",
+          "wallpaper": "dusk",
+          "model": "ice",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "night",
+          "wallpaper": "dusk",
+          "model": "night",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "night",
+          "wallpaper": "dusk",
+          "model": "cream",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "night",
+          "wallpaper": "dusk",
+          "model": "dusk",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "cream",
+          "wallpaper": "ice",
+          "model": "ice",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "cream",
+          "wallpaper": "ice",
+          "model": "night",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "cream",
+          "wallpaper": "ice",
+          "model": "cream",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "cream",
+          "wallpaper": "ice",
+          "model": "dusk",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "cream",
+          "wallpaper": "night",
+          "model": "ice",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "cream",
+          "wallpaper": "night",
+          "model": "night",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "cream",
+          "wallpaper": "night",
+          "model": "cream",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "cream",
+          "wallpaper": "night",
+          "model": "dusk",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "cream",
+          "wallpaper": "cream",
+          "model": "ice",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "cream",
+          "wallpaper": "cream",
+          "model": "night",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "cream",
+          "wallpaper": "cream",
+          "model": "cream",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "cream",
+          "wallpaper": "cream",
+          "model": "dusk",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "cream",
+          "wallpaper": "dusk",
+          "model": "ice",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "cream",
+          "wallpaper": "dusk",
+          "model": "night",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "cream",
+          "wallpaper": "dusk",
+          "model": "cream",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "cream",
+          "wallpaper": "dusk",
+          "model": "dusk",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "dusk",
+          "wallpaper": "ice",
+          "model": "ice",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "dusk",
+          "wallpaper": "ice",
+          "model": "night",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "dusk",
+          "wallpaper": "ice",
+          "model": "cream",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "dusk",
+          "wallpaper": "ice",
+          "model": "dusk",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "dusk",
+          "wallpaper": "night",
+          "model": "ice",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "dusk",
+          "wallpaper": "night",
+          "model": "night",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "dusk",
+          "wallpaper": "night",
+          "model": "cream",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "dusk",
+          "wallpaper": "night",
+          "model": "dusk",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "dusk",
+          "wallpaper": "cream",
+          "model": "ice",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "dusk",
+          "wallpaper": "cream",
+          "model": "night",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "dusk",
+          "wallpaper": "cream",
+          "model": "cream",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "dusk",
+          "wallpaper": "cream",
+          "model": "dusk",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "dusk",
+          "wallpaper": "dusk",
+          "model": "ice",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "dusk",
+          "wallpaper": "dusk",
+          "model": "night",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "dusk",
+          "wallpaper": "dusk",
+          "model": "cream",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "dusk",
+          "wallpaper": "dusk",
+          "model": "dusk",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        }
+      ],
+      "fail": []
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "results": [
+        {
+          "base": "ice",
+          "wallpaper": "ice",
+          "model": "ice",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000003,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "ice",
+          "wallpaper": "ice",
+          "model": "night",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000003,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "ice",
+          "wallpaper": "ice",
+          "model": "cream",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000003,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "ice",
+          "wallpaper": "ice",
+          "model": "dusk",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000003,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "ice",
+          "wallpaper": "night",
+          "model": "ice",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000003,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "ice",
+          "wallpaper": "night",
+          "model": "night",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000003,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "ice",
+          "wallpaper": "night",
+          "model": "cream",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000003,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "ice",
+          "wallpaper": "night",
+          "model": "dusk",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000003,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "ice",
+          "wallpaper": "cream",
+          "model": "ice",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000003,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "ice",
+          "wallpaper": "cream",
+          "model": "night",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000003,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "ice",
+          "wallpaper": "cream",
+          "model": "cream",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000003,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "ice",
+          "wallpaper": "cream",
+          "model": "dusk",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000003,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "ice",
+          "wallpaper": "dusk",
+          "model": "ice",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000003,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "ice",
+          "wallpaper": "dusk",
+          "model": "night",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000003,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "ice",
+          "wallpaper": "dusk",
+          "model": "cream",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000003,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "ice",
+          "wallpaper": "dusk",
+          "model": "dusk",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000003,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "night",
+          "wallpaper": "ice",
+          "model": "ice",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000003,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "night",
+          "wallpaper": "ice",
+          "model": "night",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000003,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "night",
+          "wallpaper": "ice",
+          "model": "cream",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000003,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "night",
+          "wallpaper": "ice",
+          "model": "dusk",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000003,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "night",
+          "wallpaper": "night",
+          "model": "ice",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000003,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "night",
+          "wallpaper": "night",
+          "model": "night",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000003,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "night",
+          "wallpaper": "night",
+          "model": "cream",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000003,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "night",
+          "wallpaper": "night",
+          "model": "dusk",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000003,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "night",
+          "wallpaper": "cream",
+          "model": "ice",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000003,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "night",
+          "wallpaper": "cream",
+          "model": "night",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000003,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "night",
+          "wallpaper": "cream",
+          "model": "cream",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000003,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "night",
+          "wallpaper": "cream",
+          "model": "dusk",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000003,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "night",
+          "wallpaper": "dusk",
+          "model": "ice",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000003,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "night",
+          "wallpaper": "dusk",
+          "model": "night",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000003,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "night",
+          "wallpaper": "dusk",
+          "model": "cream",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000003,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "night",
+          "wallpaper": "dusk",
+          "model": "dusk",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000003,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "cream",
+          "wallpaper": "ice",
+          "model": "ice",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000003,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "cream",
+          "wallpaper": "ice",
+          "model": "night",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000003,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "cream",
+          "wallpaper": "ice",
+          "model": "cream",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000003,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "cream",
+          "wallpaper": "ice",
+          "model": "dusk",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000003,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "cream",
+          "wallpaper": "night",
+          "model": "ice",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000003,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "cream",
+          "wallpaper": "night",
+          "model": "night",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000003,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "cream",
+          "wallpaper": "night",
+          "model": "cream",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000003,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "cream",
+          "wallpaper": "night",
+          "model": "dusk",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000003,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "cream",
+          "wallpaper": "cream",
+          "model": "ice",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000003,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "cream",
+          "wallpaper": "cream",
+          "model": "night",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000003,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "cream",
+          "wallpaper": "cream",
+          "model": "cream",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000003,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "cream",
+          "wallpaper": "cream",
+          "model": "dusk",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000003,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "cream",
+          "wallpaper": "dusk",
+          "model": "ice",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000003,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "cream",
+          "wallpaper": "dusk",
+          "model": "night",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000003,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "cream",
+          "wallpaper": "dusk",
+          "model": "cream",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000003,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "cream",
+          "wallpaper": "dusk",
+          "model": "dusk",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000003,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "dusk",
+          "wallpaper": "ice",
+          "model": "ice",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000003,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "dusk",
+          "wallpaper": "ice",
+          "model": "night",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000003,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "dusk",
+          "wallpaper": "ice",
+          "model": "cream",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000003,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "dusk",
+          "wallpaper": "ice",
+          "model": "dusk",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000003,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "dusk",
+          "wallpaper": "night",
+          "model": "ice",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000003,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "dusk",
+          "wallpaper": "night",
+          "model": "night",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000003,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "dusk",
+          "wallpaper": "night",
+          "model": "cream",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000003,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "dusk",
+          "wallpaper": "night",
+          "model": "dusk",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000003,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "dusk",
+          "wallpaper": "cream",
+          "model": "ice",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000003,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "dusk",
+          "wallpaper": "cream",
+          "model": "night",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000003,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "dusk",
+          "wallpaper": "cream",
+          "model": "cream",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000003,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "dusk",
+          "wallpaper": "cream",
+          "model": "dusk",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000003,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "dusk",
+          "wallpaper": "dusk",
+          "model": "ice",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000003,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "dusk",
+          "wallpaper": "dusk",
+          "model": "night",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000003,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "dusk",
+          "wallpaper": "dusk",
+          "model": "cream",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000003,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "dusk",
+          "wallpaper": "dusk",
+          "model": "dusk",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247.00000000000003,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        }
+      ],
+      "fail": []
+    },
+    {
+      "width": 1280,
+      "height": 900,
+      "results": [
+        {
+          "base": "ice",
+          "wallpaper": "ice",
+          "model": "ice",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "ice",
+          "wallpaper": "ice",
+          "model": "night",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "ice",
+          "wallpaper": "ice",
+          "model": "cream",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "ice",
+          "wallpaper": "ice",
+          "model": "dusk",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "ice",
+          "wallpaper": "night",
+          "model": "ice",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "ice",
+          "wallpaper": "night",
+          "model": "night",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "ice",
+          "wallpaper": "night",
+          "model": "cream",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "ice",
+          "wallpaper": "night",
+          "model": "dusk",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "ice",
+          "wallpaper": "cream",
+          "model": "ice",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "ice",
+          "wallpaper": "cream",
+          "model": "night",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "ice",
+          "wallpaper": "cream",
+          "model": "cream",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "ice",
+          "wallpaper": "cream",
+          "model": "dusk",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "ice",
+          "wallpaper": "dusk",
+          "model": "ice",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "ice",
+          "wallpaper": "dusk",
+          "model": "night",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "ice",
+          "wallpaper": "dusk",
+          "model": "cream",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "ice",
+          "wallpaper": "dusk",
+          "model": "dusk",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "night",
+          "wallpaper": "ice",
+          "model": "ice",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "night",
+          "wallpaper": "ice",
+          "model": "night",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "night",
+          "wallpaper": "ice",
+          "model": "cream",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "night",
+          "wallpaper": "ice",
+          "model": "dusk",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "night",
+          "wallpaper": "night",
+          "model": "ice",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "night",
+          "wallpaper": "night",
+          "model": "night",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "night",
+          "wallpaper": "night",
+          "model": "cream",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "night",
+          "wallpaper": "night",
+          "model": "dusk",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "night",
+          "wallpaper": "cream",
+          "model": "ice",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "night",
+          "wallpaper": "cream",
+          "model": "night",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "night",
+          "wallpaper": "cream",
+          "model": "cream",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "night",
+          "wallpaper": "cream",
+          "model": "dusk",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "night",
+          "wallpaper": "dusk",
+          "model": "ice",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "night",
+          "wallpaper": "dusk",
+          "model": "night",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "night",
+          "wallpaper": "dusk",
+          "model": "cream",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "night",
+          "wallpaper": "dusk",
+          "model": "dusk",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "cream",
+          "wallpaper": "ice",
+          "model": "ice",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "cream",
+          "wallpaper": "ice",
+          "model": "night",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "cream",
+          "wallpaper": "ice",
+          "model": "cream",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "cream",
+          "wallpaper": "ice",
+          "model": "dusk",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "cream",
+          "wallpaper": "night",
+          "model": "ice",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "cream",
+          "wallpaper": "night",
+          "model": "night",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "cream",
+          "wallpaper": "night",
+          "model": "cream",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "cream",
+          "wallpaper": "night",
+          "model": "dusk",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "cream",
+          "wallpaper": "cream",
+          "model": "ice",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "cream",
+          "wallpaper": "cream",
+          "model": "night",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "cream",
+          "wallpaper": "cream",
+          "model": "cream",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "cream",
+          "wallpaper": "cream",
+          "model": "dusk",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "cream",
+          "wallpaper": "dusk",
+          "model": "ice",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "cream",
+          "wallpaper": "dusk",
+          "model": "night",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "cream",
+          "wallpaper": "dusk",
+          "model": "cream",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "cream",
+          "wallpaper": "dusk",
+          "model": "dusk",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "dusk",
+          "wallpaper": "ice",
+          "model": "ice",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "dusk",
+          "wallpaper": "ice",
+          "model": "night",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "dusk",
+          "wallpaper": "ice",
+          "model": "cream",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "dusk",
+          "wallpaper": "ice",
+          "model": "dusk",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "dusk",
+          "wallpaper": "night",
+          "model": "ice",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "dusk",
+          "wallpaper": "night",
+          "model": "night",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "dusk",
+          "wallpaper": "night",
+          "model": "cream",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "dusk",
+          "wallpaper": "night",
+          "model": "dusk",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "dusk",
+          "wallpaper": "cream",
+          "model": "ice",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "dusk",
+          "wallpaper": "cream",
+          "model": "night",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "dusk",
+          "wallpaper": "cream",
+          "model": "cream",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "dusk",
+          "wallpaper": "cream",
+          "model": "dusk",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "dusk",
+          "wallpaper": "dusk",
+          "model": "ice",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "dusk",
+          "wallpaper": "dusk",
+          "model": "night",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "dusk",
+          "wallpaper": "dusk",
+          "model": "cream",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        },
+        {
+          "base": "dusk",
+          "wallpaper": "dusk",
+          "model": "dusk",
+          "settings": true,
+          "panel": true,
+          "view": true,
+          "time": "08:14",
+          "readings": [
+            247,
+            83.99999999999994
+          ],
+          "selected": true,
+          "retained": true,
+          "overflow": 0,
+          "requests": 1,
+          "animations": 0
+        }
+      ],
+      "fail": []
+    }
+  ],
+  "outside": [],
+  "errors": []
+}
