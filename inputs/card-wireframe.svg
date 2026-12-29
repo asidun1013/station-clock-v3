@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="208" viewBox="0 0 680 208" role="img" aria-labelledby="title desc">
+  <title id="title">车站时刻卡 · 两档卡片线框</title>
+  <desc id="desc">原点依次为 0,0 与 0,116。上方 680×92，下方 296×92。左侧线路，中间方向及站台，右侧发车时间。</desc>
+  <g fill="white" stroke="#d9dbe1">
+    <rect x=".5" y=".5" width="679" height="91" rx="24"/>
+    <rect x=".5" y="116.5" width="295" height="91" rx="24"/>
+  </g>
+  <g id="wide" fill="#e5e9f0">
+    <rect x="24" y="24" width="56" height="44" rx="12"/>
+    <rect x="96" y="25" width="108" height="17" rx="6"/>
+    <rect x="96" y="54" width="62" height="12" rx="5"/>
+    <rect x="568" y="32" width="88" height="28" rx="7"/>
+  </g>
+  <g id="compact" transform="translate(0 116)" fill="#e5e9f0">
+    <rect x="14" y="24" width="44" height="44" rx="12"/>
+    <rect x="68" y="25" width="96" height="17" rx="6"/>
+    <rect x="68" y="54" width="62" height="12" rx="5"/>
+    <rect x="214" y="34" width="68" height="24" rx="7"/>
+  </g>
+</svg>
